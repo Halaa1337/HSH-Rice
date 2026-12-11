@@ -1,0 +1,21 @@
+﻿{
+    "_comment":  "Jade Monochrome Flow Launcher visual settings. install.ps1 applies these keys to your existing Settings.json. Theme file lives in flow-launcher/Monochrome Dark.xaml.",
+    "Theme":  "Monochrome Dark",
+    "QueryBoxFont":  "Noto Sans",
+    "QueryBoxFontSize":  16,
+    "ResultFont":  "Noto Sans",
+    "ResultItemFontSize":  16,
+    "ResultSubFont":  "Noto Sans",
+    "ResultSubItemFontSize":  13,
+    "Hotkey":  "Alt + Space",
+    "BackdropType":  1,
+    "UseDropShadowEffect":  true,
+    "WindowSize":  580,
+    "SearchWindowAlign":  "Center",
+    "SearchWindowScreen":  "Cursor",
+    "ColorScheme":  "Dark",
+    "HideOnStartup":  true,
+    "HideNotifyIcon":  false,
+    "UseAnimation":  true,
+    "StartFlowLauncherOnSystemStartup":  true
+}

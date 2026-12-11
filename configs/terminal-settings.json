@@ -1,0 +1,44 @@
+﻿{
+    "$comment":  "Jade Monochrome Windows Terminal profile. This is a reference copy of the audited settings. install.ps1 merges only the \u0027Jade\u0027 scheme and the profile defaults into your existing settings.json, leaving your own profiles intact.",
+    "profiles":  {
+                     "defaults":  {
+                                      "adjustIndistinguishableColors":  "indexed",
+                                      "colorScheme":  "Jade",
+                                      "cursorShape":  "vintage",
+                                      "elevate":  true,
+                                      "font":  {
+                                                   "cellHeight":  "1.2",
+                                                   "face":  "SpaceMono Nerd Font",
+                                                   "size":  12
+                                               },
+                                      "opacity":  90,
+                                      "padding":  "16",
+                                      "scrollbarState":  "hidden"
+                                  }
+                 },
+    "schemes":  [
+                    {
+                        "background":  "#0F1E23",
+                        "black":  "#0F1E23",
+                        "blue":  "#DDB169",
+                        "brightBlack":  "#C3C6C8",
+                        "brightBlue":  "#DDB169",
+                        "brightCyan":  "#B39A8D",
+                        "brightGreen":  "#6D8968",
+                        "brightPurple":  "#DB9AAB",
+                        "brightRed":  "#B1BE74",
+                        "brightWhite":  "#C3C6C8",
+                        "brightYellow":  "#B39A8D",
+                        "cursorColor":  "#DDB169",
+                        "cyan":  "#B39A8D",
+                        "foreground":  "#C3C6C8",
+                        "green":  "#6D8968",
+                        "name":  "Jade",
+                        "purple":  "#DB9AAB",
+                        "red":  "#B1BE74",
+                        "selectionBackground":  "#22444F",
+                        "white":  "#C3C6C8",
+                        "yellow":  "#B39A8D"
+                    }
+                ]
+}

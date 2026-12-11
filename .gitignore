@@ -1,0 +1,12 @@
+# Local backups created by backup.ps1 / install.ps1
+backups/
+*.bak
+
+# Export scratch files
+export-tmp/
+*.log
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
