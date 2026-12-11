@@ -1,4 +1,4 @@
-# Jade Monochrome — a Windows 11 Rice
+# HSH — a Windows 11 Rice
 
 A monochrome, low-contrast Windows 11 desktop built around a 36 px YASB status
 bar, a hidden native taskbar, a custom Nilesoft Shell context menu and a Jade
